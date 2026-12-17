@@ -4,7 +4,7 @@ M.A. candidate in Quantitative Methods in the Social Sciences at Columbia Univer
 
 ## Selected Project
 
-### [KPMG × Columbia QMSS: Evaluation & Testing](https://github.com/thomassong0604-oss/kpmg-eval)
+### [KPMG × Columbia University Project: Evaluation & Testing Team](https://github.com/thomassong0604-oss/kpmg-eval)
 
 Course team project evaluating systems that answer questions about SEC 10-K and 10-Q filings. The repository documents benchmark design, evaluation metrics, testing workflows, and results.
 
